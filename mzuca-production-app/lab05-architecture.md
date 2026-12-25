@@ -1,4 +1,4 @@
-mermaid
+```mermaid
 flowchart TD
     D[Developer on Ubuntu] -->|Git commit and push| G[GitHub Repository]
     G -->|Push event and source code| A[GitHub Actions]
@@ -10,7 +10,7 @@ flowchart TD
     L -->|Docker run| R[Local application: HTTP 200 OK]
     E -.->|Authorised image pull| S[Amazon ECS - proposed deployment]
     D -.->|Task definition| S
-
+```
 This diagram shows how my application moves from development to deployment. 
 GitHub stores my code, GitHub Actions automatically checks and builds it, and I manually publish my Docker image to ECR. 
 For this lab, I tested the application locally and confirmed it was working.
